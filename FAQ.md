@@ -13,3 +13,4 @@ $ gpg --import <public key>
 ```
 $ gpg --verify <signature file> <signed file>
 ```
+---
