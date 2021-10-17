@@ -79,11 +79,11 @@ sub   rsa4096 2021-10-15 [E]
 gpg --armor --detach-sign edge-home-orchestration-go-vx.x.x.tar.gz
 ```
 
-####  Extraction a copy of a key pair from local gpg keyring 
+####  Extraction a copy of a key pair from local gpg keyring
+``` 
 gpg --output edge-home-orchestration-go-public.pgp --armor --export homeedge@lfedge.org 
-
 gpg --output edge-home-orchestration-go-private.pgp --armor --export-secret-key homeedge@lfedge.org
-
+```
 > It should be noted that only the signature file (`edge-home-orchestration-go-vx.x.x.tar.gz.asc`) and the public key (`edge-home-orchestration-go-public.pgp`) must be loaded as an artifact to release.
 
 #### To sign the release using another computer
