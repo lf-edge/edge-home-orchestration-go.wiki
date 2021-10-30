@@ -79,6 +79,7 @@ sub   rsa4096 2021-10-15 [E]
 ```
 gpg --armor --detach-sign edge-home-orchestration-go-vx.x.x.tar.gz
 ```
+> If the gpg stores more than one key, you must specify the key that will be used by adding the option `-u <key-ID>` 
 
 ####  Extraction a copy of a key pair from local gpg keyring
 ``` 
