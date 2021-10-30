@@ -111,8 +111,12 @@ gpg --import <public key>
 ```
 gpg --verify <signature file> <signed file>
 ```
+> If the gpg stores more than one key, you must specify the key that will be used by adding the option `-u <key-ID>`
+
 ---
 
 ## **Where can I create a ticket issue concerning the LF Edge infrastructure?**
 
 [Get IT Support for LF Projects](https://jira.linuxfoundation.org/plugins/servlet/theme/portal/2)
+
+---
