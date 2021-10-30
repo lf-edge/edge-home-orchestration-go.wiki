@@ -89,7 +89,7 @@ git tag -s <tag>
 ```
 gpg --armor --detach-sign edge-home-orchestration-go-vx.x.x.tar.gz
 ```
-> If the gpg stores more than one key, you must specify the key that will be used by adding the option `-u <key-ID>` 
+> If you have multiple keys, you must specify the key that will be used by adding the option `-u <key-ID>` 
 
 ####  Extraction a copy of a key pair from local gpg keyring
 ``` 
@@ -121,7 +121,7 @@ gpg --import <public key>
 ```
 gpg --verify <signature file> <signed file>
 ```
-> If the gpg stores more than one key, you must specify the key that will be used by adding the option `-u <key-ID>`
+> If you have multiple keys, you must specify the key that will be used by adding the option `-u <key-ID>`
 
 ---
 
