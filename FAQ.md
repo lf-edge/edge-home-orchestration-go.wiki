@@ -75,6 +75,16 @@ uid                      LF Home Edge (Keys for edge-home-orchestration-go) <hom
 sub   rsa4096 2021-10-15 [E]
 ``` 
 
+#### Create and sign a tag with your created key
+Set your GPG signing key in Git
+```
+git config --global user.signingkey <key-ID>
+```
+Create and sign the tag
+```
+git tag -s <tag>
+
+```
 #### Sign the release tarball with your created key  
 ```
 gpg --armor --detach-sign edge-home-orchestration-go-vx.x.x.tar.gz
