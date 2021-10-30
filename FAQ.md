@@ -1,7 +1,7 @@
 ## Contents
 [How to sign a release using GPG?](#how-to-sign-a-release-using-gpg-for-maintainers)  
 [How to use GPG to verify signed release?](#how-to-use-gpg-to-verify-signed-release)  
-[Where can I create a ticket issue concerning infrastructure?](#where-can-i-create-a-ticket-issue-concerning-infrastructure)  
+[Where can I create a ticket issue concerning the LF Edge infrastructure?](#where-can-i-create-a-ticket-issue-concerning-the-lf-edge-infrastructure)  
 
 
 ## **How to sign a release using GPG? (for maintainers)**
@@ -113,6 +113,6 @@ gpg --verify <signature file> <signed file>
 ```
 ---
 
-## **Where can I create a ticket issue concerning infrastructure?**
+## **Where can I create a ticket issue concerning the LF Edge infrastructure?**
 
 [Get IT Support for LF Projects](https://jira.linuxfoundation.org/plugins/servlet/theme/portal/2)
