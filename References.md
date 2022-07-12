@@ -32,4 +32,6 @@
 
   * [Home Edge Earns the CII Best Practices Badge](https://www.lfedge.org/2021/03/16/home-edge-earns-the-cii-best-practices-badge/)
 
-## Other
+## Other  
+
+  * [LFX Security](https://security.lfx.linuxfoundation.org/#/a092M00001IfRAUQA3/overview)
